@@ -1,2 +1,2 @@
 * [[home]]
-* [[Functions]]（機能について）
+* [[Github]]（Github運用について）
