@@ -10,10 +10,10 @@ epoc-software-openプロジェクト（仮）では、以下の目的のため�
 ## プロジェクト
   
 2020年7月16日現在、以下の3つのプロジェクトが存在します。  
-* csnc  
+* csnc（当リポジトリ）  
 Clinical trial Support system for NetCommons
 * SEDC  
-Smart EDC System
+Smart EDC System（[[https://github.com/epoc-software-open/SEDC]]）
   
 # 機能について
   
