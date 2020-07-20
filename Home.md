@@ -1,16 +1,2 @@
-# Github運用資料
-
-## Githubを使用する目的
-
-epoc-software-openプロジェクト（仮）では、以下の目的のため、Githubを運用します。  
-* がんの薬の臨床研究に使用できるシステムを公開することで、がん医療へ貢献するため。
-* epoc-software-openプロジェクトで公開するソフトウェアに関する情報共有。
-* epoc-software-openプロジェクトで公開するソフトウェアに不具合があった場合の修正プログラムの提供を期待します。
-
-## プロジェクト
-  
-2020年7月16日現在、以下の3つのプロジェクトが存在します。  
-* csnc  
-Clinical trial Support system for NetCommons
-* SEDC  
-Smart EDC System
+ここは「epoc-software-openプロジェクト（仮称）」のページです。  
+右のメニューから必要なページを参照していただけますようお願いいたします。
